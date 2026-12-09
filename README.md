@@ -7,6 +7,13 @@
 
   <h3 align="center">Patterson Portfolio Template</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 7" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
   <p align="center">
     Un template de portfolio moderno y profesional con React, TypeScript y animaciones fluidas
     <br />
@@ -63,10 +70,10 @@ Un template de portfolio minimalista y elegante diseñado para desarrolladores q
 
 ## 📋 Prerequisitos
 
-Asegúrate de tener instalado Node.js (versión 18 o superior) y npm:
+Asegúrate de tener instalado Node.js 20.19+ o 22.12+ (requerido por Vite 7) y npm:
 
 ```sh
-node --version  # v18.0.0 o superior
+node --version  # v20.19.0+ o v22.12.0+
 npm --version   # 9.0.0 o superior
 ```
 
@@ -166,7 +173,7 @@ También puedes simplemente abrir un issue con la etiqueta "enhancement".
 
 ¡No olvides darle una estrella al proyecto! ⭐
 
-## 📝 License
+## 📝 Licencia
 
 Distribuido bajo la licencia especificada en `LICENSE.TXT`. Ver el archivo para más información.
 
